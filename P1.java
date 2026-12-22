@@ -5,29 +5,29 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-        String[] dept = {"CSE", "ECE", "MECH"};
+        String[] dept = {"CSE", "ECE", "MECH"}; // string array
 
-        int[] c = {
+        int[] input = {
             sc.nextInt(),
             sc.nextInt(),
             sc.nextInt()
-        };
+        }; // array
 
-        if (c[0] < 0 || c[1] < 0 || c[2] < 0) {
+        if (input[0] < 0 || input[1] < 0 || input[2] < 0) {
             System.out.println("Input is Invalid");
         }
 
-        else if (c[0] == c[1] && c[1] == c[2]) {
+        else if (input[0] == input[1] && input[1] == input[2]) {
             System.out.println(
                 "None of the department has got the highest placement"
             );
         }
 
         else {
-            int top = Math.max(c[0], Math.max(c[1], c[2]));
+            int top = Math.max(input[0], Math.max(input[1], input[2]));
 
             for (int i = 0; i < 3; i++) {
-                if (c[i] == top) {
+                if (input[i] == top) {
                     System.out.println(dept[i]);
                 }
             }
