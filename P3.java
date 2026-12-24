@@ -1,12 +1,12 @@
 import java.util.Scanner;
 
-class Student {
+public class Student {
     int rollNo;
     String name;
     int[] marks = new int[5];
 
     // Parameterized Constructor
-    Student(int rollNo, String name, int[] marks) {
+   public Student(int rollNo, String name, int[] marks) {
         this.rollNo = rollNo;
         this.name = name;
         this.marks = marks;
@@ -63,7 +63,7 @@ public class Main {
 
         int[] marks = new int[5];
 
-        System.out.println("Enter marks of 5 subjects:");
+        System.out.println("Enter marks : ");
 
         for (int i = 0; i < 5; i++) {
             System.out.print("Subject " + (i + 1) + ": ");
